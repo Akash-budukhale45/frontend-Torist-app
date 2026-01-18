@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Travel Explorer — Home</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="nav">
+    <div class="nav-left">
+      <h1 class="brand">Travel Explorer</h1>
+    </div>
+    <nav class="nav-right">
+      <a href="index.html" class="nav-link active">Home</a>
+      <a href="destination.html" class="nav-link">Destinations</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero small">
+      <div class="hero-inner">
+        <h2>Find your next adventure</h2>
+        <p>Search destinations, filter by category or budget and book instantly.</p>
+      </div>
+    </section>
+
+    <section class="controls">
+      <div class="search-wrap">
+        <input id="searchInput" type="search" placeholder="Search destinations (e.g. Bali, Paris)"/>
+      </div>
+
+      <div class="filters">
+        <select id="categoryFilter">
+          <option value="">All Categories</option>
+          <option value="beach">Beach</option>
+          <option value="city">City</option>
+          <option value="mountain">Mountain</option>
+          <option value="adventure">Adventure</option>
+        </select>
+
+        <select id="budgetFilter">
+          <option value="">All Budgets</option>
+          <option value="low">&lt; $1000</option>
+          <option value="mid">$1000 - $1400</option>
+          <option value="high">&gt; $1400</option>
+        </select>
+
+        <button id="resetBtn" class="btn-ghost">Reset</button>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="section-title">Popular Destinations</h2>
+      <div id="destinationList" class="grid"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Travel Explorer — Built with ❤️</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

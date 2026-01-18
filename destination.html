@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Travel Explorer — Destination</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="nav">
+    <div class="nav-left">
+      <h1 class="brand">Travel Explorer</h1>
+    </div>
+    <nav class="nav-right">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="destination.html" class="nav-link active">Destinations</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section id="detailWrapper" class="detail-wrapper">
+      <!-- populated by JS -->
+    </section>
+  </main>
+
+  <!-- Booking Modal -->
+  <div id="bookingModal" class="modal">
+    <div class="modal-content">
+      <button id="closeModal" class="modal-close">&times;</button>
+      <h3 id="modalTitle">Book Trip</h3>
+      <form id="bookingForm" class="form">
+        <input type="text" name="name" id="b_name" placeholder="Your name" required />
+        <input type="email" name="email" id="b_email" placeholder="Email" required />
+        <input type="number" name="travelers" id="b_travelers" placeholder="Number of travelers" min="1" value="1" required />
+        <input type="date" name="date" id="b_date" required />
+        <div class="form-actions">
+          <button type="submit" class="btn-primary">Confirm Booking</button>
+          <button type="button" id="cancelBtn" class="btn-ghost">Cancel</button>
+        </div>
+      </form>
+      <div id="bookSuccess" class="hidden success-box"></div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <p>© <span id="year2"></span> Travel Explorer</p>
+  </footer>
+
+  <script src="js/destination.js"></script>
+</body>
+</html>
